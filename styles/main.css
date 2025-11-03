@@ -1,0 +1,167 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #f3f4f6;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+header {
+  background: linear-gradient(135deg, #6c63ff, #00c896);
+  color: #fff;
+  width: 100%;
+  padding: 1.2rem 1rem;
+  text-align: center;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  font-size: 1.6rem;
+}
+
+main {
+  width: 100%;
+  max-width: 420px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+
+.add-task {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.add-task h2 {
+  font-size: 1.1rem;
+  color: #6c63ff;
+  text-align: center;
+  margin-bottom: 0.3rem;
+}
+
+.add-task input {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 0.8rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.add-task input:focus {
+  border-color: #6c63ff;
+}
+
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 0.9rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: #6c63ff;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #554dd8;
+}
+
+.btn-secondary {
+  background: #00c896;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: #00a87a;
+}
+
+.btn-accent {
+  background: #ffb74d;
+  color: #fff;
+}
+
+.btn-accent:hover {
+  background: #ffa726;
+}
+
+.task-actions {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.task {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.task h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.3rem;
+}
+
+.task small {
+  color: #666;
+}
+
+.task.completed {
+  background: #e6f7e6;
+  border-left: 4px solid #00c896;
+  text-decoration: line-through;
+  color: #555;
+}
+
+.task button {
+  background: #ff5a5f;
+  margin-top: 0.7rem;
+  width: 100%;
+}
+
+.task button:hover {
+  background: #e0484d;
+}
+
+
+@media (max-width: 480px) {
+  main {
+    padding: 1rem;
+  }
+  button {
+    font-size: 0.95rem;
+  }
+}

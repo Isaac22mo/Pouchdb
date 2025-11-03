@@ -1,0 +1,23 @@
+{
+    "name" : "PWA Pouchdb",
+    "short_name" : "Gestor PWA",
+    "start_url": "/Pouchdb/",
+    "scope": "/Pouchdb/",
+    "display" : "standalone",
+    "background_color" : "#1A202C",
+    "theme_color" : "#4A90E2",
+    "description" : "Una aplicación para gestionar tareas, funciona offline",
+    "icons" : [
+        {
+            "src": "/Pouchdb/images/icons/192.png",
+            "sizes" : "192x192",
+            "type" : "image/png"
+        },
+        {
+            "src": "/Pouchdb/images/icons/512.png",
+            "sizes" : "192x192",
+            "type" : "image/png"
+
+        }
+    ]
+}

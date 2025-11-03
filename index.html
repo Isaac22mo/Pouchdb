@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <base href="/Pouchdb/">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles/main.css">
+
+  <title>POUCHDB</title>
+</head>
+
+<body>
+  <header>
+    <h1>Mis tareas</h1>
+  </header>
+
+  <main>
+    <section class="add-task">
+      <h2>Nueva tarea</h2>
+      <input type="text" id="nombre" placeholder="Nombre de la tarea" />
+      <input type="date" id="fecha" />
+      <button id="btnAdd" class="btn-primary">Agregar</button>
+    </section>
+
+    <section class="task-actions">
+      <button id="btnList" class="btn-secondary">Listar tareas</button>
+      <button id="btnCompleteAll" class="btn-accent">Completar todas</button>
+    </section>
+
+    <section id="taskContainer" class="task-list">
+
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/pouchdb@9.0.0/dist/pouchdb.min.js"></script>
+  <script src="scripts/app.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
